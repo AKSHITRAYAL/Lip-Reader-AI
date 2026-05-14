@@ -1,0 +1,8 @@
+tensorflow
+opencv-python
+mediapipe
+imageio
+matplotlib
+gradio
+numpy
+pandas

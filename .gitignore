@@ -1,0 +1,19 @@
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
+*.pyc
+
+# Models
+model/*.keras
+
+# Dataset
+data/
+
+# Videos
+*.mp4
+*.mpg
+*.zip
+
+# Large files
+*.h5
